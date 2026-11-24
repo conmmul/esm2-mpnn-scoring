@@ -1,0 +1,6 @@
+data/
+results/
+ProteinMPNN/
+results_archive.zip
+.ipynb_checkpoints/
+__pycache__/
